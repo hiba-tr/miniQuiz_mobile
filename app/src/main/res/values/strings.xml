@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MiniQuiz</string>
+    <string-array name="question_counts">
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+    </string-array>
+</resources>
